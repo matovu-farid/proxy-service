@@ -5,3 +5,6 @@
 ./.idea
 ./.DS_Store
 ./serverless
+./restart-docker.sh
+./openai_api_key.txt
+
